@@ -1,4 +1,4 @@
-# English Pocket 3.0
+# English Pocket 3.1
 
 Aplicación gratuita y autónoma. No usa cuentas, publicidad, servidores de datos ni bibliotecas externas. Incluye las 42 tarjetas originales y botones para añadir las colecciones originales de 100 y 80 tarjetas.
 
@@ -31,3 +31,12 @@ En la app anterior: Ajustes → Exportar copia JSON. Guarda el archivo en Descar
 - https://docs.github.com/es/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 - https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios
 - https://support.apple.com/es-es/104996
+
+## Actualizar desde 3.0: audio de ejemplos
+
+1. Exporta una copia de seguridad antes de actualizar.
+2. En el repositorio existente, reemplaza `index.html`, `sw.js` y `manifest.webmanifest` en la misma ruta. No cambies la dirección de la aplicación.
+3. Tras publicarse, abre la aplicación con Internet. Cierra y vuelve a abrir si aparece la versión anterior; comprueba el número 3.1. No borres los datos del sitio.
+4. Gira una tarjeta con un ejemplo y pulsa «Escuchar frase». Se lee la primera línea inglesa, no la traducción. Para nuevas tarjetas, escribe la frase en inglés en la primera línea del campo Ejemplo y su traducción en la segunda. Las notas que empiecen por `Nota:` no tienen botón de frase. Las notas conocidas de las colecciones originales se excluyen; si una nota antigua personalizada aparece como frase, edítala con ese prefijo.
+
+La versión de datos sigue siendo 1 y la clave de almacenamiento local no cambia. No es necesario volver a importar las colecciones. Audio mediante síntesis de voz del navegador; la disponibilidad sin conexión depende de las voces instaladas.

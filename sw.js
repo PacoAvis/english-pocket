@@ -1,5 +1,5 @@
 // Bump VERSION whenever any published asset changes.
-const VERSION = '3.0.0';
+const VERSION = '3.1.0';
 const PREFIX = 'english-pocket:' + self.registration.scope + ':';
 const CACHE = PREFIX + VERSION;
 const ASSETS = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','english_pocket_100_tarjetas.json','english_pocket_80_viajes.json'].map(p=>new URL(p,self.registration.scope).href);
